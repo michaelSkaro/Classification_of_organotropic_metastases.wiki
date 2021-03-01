@@ -3,7 +3,7 @@
     The maths 🔢 
     # Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
       
-      ```sudo pip install imbalanced-learn```
+      '''sudo pip install imbalanced-learn'''
       
       # Read in the data to fit
 
