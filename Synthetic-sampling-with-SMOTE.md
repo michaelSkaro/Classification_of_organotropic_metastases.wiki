@@ -3,14 +3,18 @@
     The maths 🔢 
     # Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
       
-      '''sudo pip install imbalanced-learn'''
+      ```python
+      sudo pip install imbalanced-learn
+      ```
       
       # Read in the data to fit
 
-      ```X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")```
+      ```python
+      X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
+      ```
       
       # Trace clustering in multidimensional space
-      ```
+      ```python
       time_start = time.time()
       tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
       tsne_results = tsne.fit_transform(X)
@@ -30,7 +34,7 @@
         palette=palette,
         alpha=1.0,
         )
-        
+        ```
 
 
 
