@@ -1,11 +1,8 @@
-#### Using Synthetic minority over sampling technique:
+# Using Synthetic minority over sampling technique:
  ## The SMOTE algorithm.
     The maths 🔢 
-    # Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
-      ```python
-      s = "Python syntax highlighting"
-      print s
-      ```
+    ### Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
+      
 
 
 
@@ -13,13 +10,13 @@
       sudo pip install imbalanced-learn
       ```
       
-      # Read in the data to fit
+      ### Read in the data to fit
 
       ```python
       X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
       ```
       
-      # Trace clustering in multidimensional space
+      ###Trace clustering in multidimensional space
       ```python
       time_start = time.time()
       tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
@@ -45,10 +42,10 @@
 
 
 
-# Look at the shape of the data to construct the input layer.
-print("We have {} instances of data with {} variables".format(*X.shape))
+ ## Look at the shape of the data to construct the input layer.
+ print("We have {} instances of data with {} variables".format(*X.shape))
       
-    # SMOTE for Balancing Data
+    ### SMOTE for Balancing Data
 
 
  ## Flavors of SMOTE for RNA transcript profiling data.
