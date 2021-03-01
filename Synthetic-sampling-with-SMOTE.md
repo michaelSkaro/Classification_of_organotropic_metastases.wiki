@@ -2,7 +2,13 @@
  ## The SMOTE algorithm.
     The maths 🔢 
     # Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
-      
+      ```python
+      s = "Python syntax highlighting"
+      print s
+      ```
+
+
+
       ```python
       sudo pip install imbalanced-learn
       ```
