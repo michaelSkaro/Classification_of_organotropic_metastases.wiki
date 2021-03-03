@@ -29,10 +29,36 @@ sns_plt = sns.scatterplot(
         )
 ```
 ### View All:
-![6_Tumors](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE%20_all_cancers.png)
+![6 Tumor Types](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE%20_all_cancers.png)
+
+### unbalanced data set
+X = pd.read_csv("Annotated_BLCA_RNAexpression_TCGA.csv")
+```
+
+time_start = time.time()
+tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
+tsne_results = tsne.fit_transform(X)
+print("t-SNE done! Time elapsed: {} seconds".format(time.time() - time_start))
+
+sns.set_context("paper")
+sns.set(rc={"figure.figsize": (11.7, 8.27)})
+palette = sns.color_palette("bright", 2)
+sns.set_style("ticks")
 
 
+sns_plt = sns.scatterplot(
+    tsne_results[:, 0],
+    tsne_results[:, 1],
+    hue=y,
+    legend="full",
+    palette=palette,
+    alpha=1.0,
+)
 
+figure = sns_plt.get_figure()
+figure.savefig("TSNE_BLCA_unbalanced_lung.png", dpi=400)
+
+![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE_BLCA_unbalanced_lung.png)
 
 ### Balance Data set
 ```python
@@ -55,8 +81,8 @@ def label_sample (row):
 
 X['pos_neg'] = X.apply (lambda row: label_sample(row), axis=1)
 ```
-# Look at the shape of the data to construct the input layer.
 
+### View Balanced image:
 ```python
 organs = np.array(X.pop("labels"))
 y = np.array(X.pop("pos_neg"))
@@ -70,8 +96,8 @@ print(counter)
 oversample = SMOTE()
 X, y = oversample.fit_resample(X, y)
 ```
+![Balanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE_BLCA_balanced_Lung.png)
 
-### View Balanced image:
 
 
  ## Look at the shape of the data to construct the input layer.
