@@ -1,10 +1,6 @@
 # Using Synthetic minority over sampling technique:
  ## The SMOTE algorithm.
-    The maths 🔢 
     ### Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
-      
-
-
 
       ```python
       sudo pip install imbalanced-learn
@@ -38,7 +34,7 @@
         alpha=1.0,
         )
         ```
-        ![Unbalanced Bladder tumors metastasizing to lung vs. Bladder tumors metastasizing to lungs](https://https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
+        ![Unbalanced Bladder tumors metastasizing to lung vs. Bladder tumors metastasizing to lungs] (https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
 
 
 
