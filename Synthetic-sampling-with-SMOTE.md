@@ -58,7 +58,7 @@ figure.savefig("TSNE_BLCA_unbalanced_lung.png", dpi=400)
 ```
 ![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE_BLCA_unbalanced_lung.png)
 
-### Balance Data set
+### Label the pos and neg cases for lung metastasis and positive and negative classes
 ```python
 def label_sample (row):
    if row['labels'] == "Bladder":
@@ -87,10 +87,6 @@ y = np.array(X.pop("pos_neg"))
 samples = np.array(X.pop("barcode"))
 
 #summarize class distribution
-counter = Counter(y)
-print(counter)
-# define pipeline
-# transform the dataset
 oversample = SMOTE()
 X, y = oversample.fit_resample(X, y)
 ```
