@@ -38,7 +38,7 @@
         alpha=1.0,
         )
         ```
-
+        ![Unbalanced Bladder tumors metastasizing to lung vs. Bladder tumors metastasizing to lungs](https://https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
 
 
 
