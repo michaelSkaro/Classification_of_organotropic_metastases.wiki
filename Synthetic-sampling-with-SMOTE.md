@@ -99,14 +99,3 @@ X, y = oversample.fit_resample(X, y)
 ![Balanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE_BLCA_balanced_Lung.png)
 
 
-
- ## Look at the shape of the data to construct the input layer.
- print("We have {} instances of data with {} variables".format(*X.shape))
-      
-    ### SMOTE for Balancing Data
-
-
- ## Flavors of SMOTE for RNA transcript profiling data.
- ## Troubleshooting sample bridges.
- ## How much is too much?
-
