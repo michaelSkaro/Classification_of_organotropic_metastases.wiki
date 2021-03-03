@@ -34,10 +34,7 @@
         alpha=1.0,
         )
         ```
-![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
-
-
-
+![Graphical overview](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/MOT_overview.png)
  ## Look at the shape of the data to construct the input layer.
  print("We have {} instances of data with {} variables".format(*X.shape))
       
