@@ -33,7 +33,7 @@ sns_plt = sns.scatterplot(
 
 ### unbalanced data set
 X = pd.read_csv("Annotated_BLCA_RNAexpression_TCGA.csv")
-```
+
 ```python
 time_start = time.time()
 tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
@@ -96,6 +96,7 @@ print(counter)
 oversample = SMOTE()
 X, y = oversample.fit_resample(X, y)
 ```
+
 ![Balanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/TSNE_BLCA_balanced_Lung.png)
 
 
