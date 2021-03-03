@@ -1,10 +1,8 @@
 # Using Synthetic minority over sampling technique:
- ## The SMOTE algorithm.
     ### Synthetic Minority Oversampling Technique: A library for solving imbalanced data representation
 ```python
 sudo pip install imbalanced-learn
 ```
-### Read in the data to fit
 
 ```python
 X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
