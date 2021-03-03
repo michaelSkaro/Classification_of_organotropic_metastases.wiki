@@ -10,19 +10,16 @@ sudo pip install imbalanced-learn
 X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
 ```
 ###Trace clustering in multidimensional space
-      ```python
-      time_start = time.time()
-      tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
-      tsne_results = tsne.fit_transform(X)
-      print("t-SNE done! Time elapsed: {} seconds".format(time.time() - time_start))
-
-      sns.set_context("paper")
-      sns.set(rc={"figure.figsize": (11.7, 8.27)})
-      palette = sns.color_palette("bright", 6)
-      sns.set_style("ticks")
-
-
-      sns_plt = sns.scatterplot(
+```python
+time_start = time.time()
+tsne = TSNE(n_components=2, verbose=1, perplexity=40, n_iter=300)
+tsne_results = tsne.fit_transform(X)
+print("t-SNE done! Time elapsed: {} seconds".format(time.time() - time_start))
+sns.set_context("paper")
+sns.set(rc={"figure.figsize": (11.7, 8.27)})
+palette = sns.color_palette("bright", 6)
+sns.set_style("ticks")
+sns_plt = sns.scatterplot(
         tsne_results[:, 0],
         tsne_results[:, 1],
         hue=y,
@@ -30,12 +27,13 @@ X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
         palette=palette,
         alpha=1.0,
         )
-        ```
-        ![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
+```
+### View unbalanced:
+![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
 
 ### Balance Data set
 ```python
-        def label_sample (row):
+def label_sample (row):
    if row['labels'] == "Bladder":
       return 'Negative'
    if row['labels'] == "Bone":
@@ -53,11 +51,10 @@ X = pd.read_csv("RNAExpression_6_cancer_types_TCGA.csv")
    return 'Other'
 
 X['pos_neg'] = X.apply (lambda row: label_sample(row), axis=1)
-
+```
 # Look at the shape of the data to construct the input layer.
-print("We have {} instances of data with {} variables".format(*X.shape))
 
-
+```python
 organs = np.array(X.pop("labels"))
 y = np.array(X.pop("pos_neg"))
 samples = np.array(X.pop("barcode"))
@@ -71,6 +68,7 @@ oversample = SMOTE()
 X, y = oversample.fit_resample(X, y)
 ```
 
+### View Balanced image:
 ![Balanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_Lung_No_feature.pdf)
 
  ## Look at the shape of the data to construct the input layer.
