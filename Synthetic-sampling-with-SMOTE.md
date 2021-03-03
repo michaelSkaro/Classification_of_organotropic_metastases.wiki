@@ -34,7 +34,7 @@
         alpha=1.0,
         )
         ```
-[Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
+![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
 
 
 
