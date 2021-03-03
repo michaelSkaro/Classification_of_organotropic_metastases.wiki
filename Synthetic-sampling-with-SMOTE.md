@@ -28,8 +28,11 @@ sns_plt = sns.scatterplot(
         alpha=1.0,
         )
 ```
-### View unbalanced:
-![Unbalanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_unbalanced.pdf)
+### View All:
+![6_Tumors](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE%20_all_cancers.png)
+
+
+
 
 ### Balance Data set
 ```python
@@ -69,7 +72,7 @@ X, y = oversample.fit_resample(X, y)
 ```
 
 ### View Balanced image:
-![Balanced](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/imgaes/TSNE_BLCA_Lung_No_feature.pdf)
+
 
  ## Look at the shape of the data to construct the input layer.
  print("We have {} instances of data with {} variables".format(*X.shape))
