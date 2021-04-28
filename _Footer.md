@@ -1,1 +1,0 @@
-![Tidyr data cleaning BLCA](https://github.com/michaelSkaro/Classification_of_organotropic_metastases/blob/master/images/Tidyr_data_cleaning_example_BLCA.png)
